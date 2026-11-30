@@ -6,7 +6,6 @@ In my recent role as a Marketing Strategist at an early-stage company, I worked 
 
 AI product management brings these different parts of my experience together: research, UX, strategy, experiment design and GTM.
 
-
 ## Featured Case Studies
 
 ### [Fireflies.ai: Meeting Action-Item Ownership and Outcome Tracking](https://github.com/sonikadalakoti/fireflies-ai-commitment-closure-case-study)
@@ -20,6 +19,12 @@ Explored how Fireflies.ai could help teams confirm ownership, keep meeting-gener
 Proposed a retention experience to help inconsistent fitness users return after missing a workout through recovery workouts, earned streak protection and cooperative challenges. Created a PRD and a four-week experiment plan using 7-day repeat workout rate as the primary success metric.
 
 **Focus areas:** product strategy, user segmentation, PRD writing, experiment design, success metrics and product trade-offs.
+
+### [BookMyShow: Reducing Booking Friction to Improve Checkout Conversion](https://github.com/sonikadalakoti/bookmyshow-product-case-study)
+
+Evaluated BookMyShow's movie ticket booking journey to identify usability friction and prioritise improvements in navigation, checkout clarity and booking recovery. Built an interactive prototype demonstrating four booking and recovery scenarios, supported by product trade-offs, proposed success metrics and a validation plan.
+
+**Focus areas:** heuristic evaluation, UX research, product prioritisation, interaction design, interactive prototyping and success metrics.
 
 ## What I'm Looking For
 
