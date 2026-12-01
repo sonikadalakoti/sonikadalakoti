@@ -6,6 +6,10 @@ In my recent role as a Marketing Strategist at an early-stage company, I worked 
 
 AI product management brings these different parts of my experience together: research, UX, strategy, experiment design and GTM.
 
+## My Portfolio
+
+[Explore my Product Management Portfolio](https://whr.bio/sonikadalakoti)
+
 ## Featured Case Studies
 
 ### [Fireflies.ai: Meeting Action-Item Ownership and Outcome Tracking](https://github.com/sonikadalakoti/fireflies-ai-commitment-closure-case-study)
@@ -33,3 +37,5 @@ I have completed the **AI-First Product Management** program from Airtribe and a
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/sonika-dalakoti/)
+
+
